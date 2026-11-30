@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:26:17.076472+00:00",
+  "updatedAt": "2026-11-30T17:13:30.435699+00:00",
   "policy": "Product deals require an explicit current price plus a source-documented discount. No inferred old prices.",
   "sources": [
     {
@@ -35,63 +35,63 @@
       "products": [
         {
           "store": "ALDI",
-          "title": " cuisine, du samedi 28/11 au lundi 30/11\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-prod",
-          "price": 3.59,
-          "oldPrice": 4.49,
+          "title": "mercredi 02/12 au lundi 07/12\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/",
+          "price": 2.39,
+          "oldPrice": 2.99,
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-11-29T14:26:19.109337+00:00"
+          "checkedAt": "2026-11-30T17:13:32.647355+00:00"
         },
         {
           "store": "ALDI",
-          "title": "di 28/11 au lundi 30/11\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Dig",
-          "price": 3.59,
-          "oldPrice": 4.49,
+          "title": " lundi 07/12\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-co",
+          "price": 2.39,
+          "oldPrice": 2.99,
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-11-29T14:26:19.109391+00:00"
+          "checkedAt": "2026-11-30T17:13:32.647406+00:00"
         },
         {
           "store": "ALDI",
-          "title": "ocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/s48/push/S48_media-chocolat-m.png\",\"datePublished\":\"\",\"description\":\"Dé",
-          "price": 3.59,
-          "oldPrice": 4.49,
+          "title": "//prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S49/push/S49_media-chocolat-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez nos Assortiments de choc",
+          "price": 2.39,
+          "oldPrice": 2.99,
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-11-29T14:26:19.109421+00:00"
+          "checkedAt": "2026-11-30T17:13:32.647432+00:00"
         },
         {
           "store": "ALDI",
-          "title": "entUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/s48/push/S48_media-chocolat-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez nos Ballo",
-          "price": 3.59,
-          "oldPrice": 4.49,
+          "title": "dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S49/push/S49_media-chocolat-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez nos Assortiments de chocolats au lait SEA",
+          "price": 2.39,
+          "oldPrice": 2.99,
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-11-29T14:26:19.109445+00:00"
+          "checkedAt": "2026-11-30T17:13:32.647453+00:00"
         },
         {
           "store": "ALDI",
-          "title": ":contentNode\",\"imageL\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/s48/push/S48_media-chocolat-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/n",
-          "price": 3.59,
-          "oldPrice": 4.49,
+          "title": "e\",\"imageL\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S49/push/S49_media-chocolat-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-",
+          "price": 2.39,
+          "oldPrice": 2.99,
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-11-29T14:26:19.111855+00:00"
+          "checkedAt": "2026-11-30T17:13:32.649245+00:00"
         },
         {
           "store": "ALDI",
-          "title": "ageL\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/s48/push/S48_media-chocolat-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-assets",
-          "price": 3.59,
-          "oldPrice": 4.49,
+          "title": "s://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S49/push/S49_media-chocolat-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital",
+          "price": 2.39,
+          "oldPrice": 2.99,
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-11-29T14:26:19.111890+00:00"
+          "checkedAt": "2026-11-30T17:13:32.649272+00:00"
         }
       ]
     },
