@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:34:59.422322+00:00",
+  "updatedAt": "2026-12-07T17:21:20.190911+00:00",
   "policy": "Product deals require an explicit current price plus a source-documented discount. No inferred old prices.",
   "sources": [
     {
@@ -35,63 +35,63 @@
       "products": [
         {
           "store": "ALDI",
-          "title": "mercredi 02/12 au lundi 07/12\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/",
-          "price": 2.39,
-          "oldPrice": 2.99,
-          "discountPercent": 20,
+          "title": "edi 08/12 au lundi 14/12\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Di",
+          "price": 3.39,
+          "oldPrice": 3.99,
+          "discountPercent": 15,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-06T14:35:01.245426+00:00"
+          "checkedAt": "2026-12-07T17:21:21.744844+00:00"
         },
         {
           "store": "ALDI",
-          "title": " lundi 07/12\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-co",
-          "price": 2.39,
-          "oldPrice": 2.99,
-          "discountPercent": 20,
+          "title": "i 14/12\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content",
+          "price": 3.39,
+          "oldPrice": 3.99,
+          "discountPercent": 15,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-06T14:35:01.245474+00:00"
+          "checkedAt": "2026-12-07T17:21:21.744885+00:00"
         },
         {
           "store": "ALDI",
-          "title": "//prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S49/push/S49_media-chocolat-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez nos Assortiments de choc",
-          "price": 2.39,
-          "oldPrice": 2.99,
-          "discountPercent": 20,
+          "title": "m.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S50/push/S50_media-gourmet-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez notre Bloc de foie gras de canard GO",
+          "price": 3.39,
+          "oldPrice": 3.99,
+          "discountPercent": 15,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-06T14:35:01.245497+00:00"
+          "checkedAt": "2026-12-07T17:21:21.744903+00:00"
         },
         {
           "store": "ALDI",
-          "title": "dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S49/push/S49_media-chocolat-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez nos Assortiments de chocolats au lait SEA",
-          "price": 2.39,
-          "oldPrice": 2.99,
-          "discountPercent": 20,
+          "title": "duct-assets/fr/Digital/cms-content/homepage/2026/S50/push/S50_media-gourmet-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez notre Bloc de foie gras de canard GOURMET FINEST CUIS",
+          "price": 3.39,
+          "oldPrice": 3.99,
+          "discountPercent": 15,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-06T14:35:01.245527+00:00"
+          "checkedAt": "2026-12-07T17:21:21.744917+00:00"
         },
         {
           "store": "ALDI",
-          "title": "e\",\"imageL\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S49/push/S49_media-chocolat-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-",
-          "price": 2.39,
-          "oldPrice": 2.99,
-          "discountPercent": 20,
+          "title": "imageL\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S50/push/S50_media-gourmet-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-asset",
+          "price": 3.39,
+          "oldPrice": 3.99,
+          "discountPercent": 15,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-06T14:35:01.247332+00:00"
+          "checkedAt": "2026-12-07T17:21:21.746214+00:00"
         },
         {
           "store": "ALDI",
-          "title": "s://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S49/push/S49_media-chocolat-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital",
-          "price": 2.39,
-          "oldPrice": 2.99,
-          "discountPercent": 20,
+          "title": "prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S50/push/S50_media-gourmet-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-",
+          "price": 3.39,
+          "oldPrice": 3.99,
+          "discountPercent": 15,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-06T14:35:01.247357+00:00"
+          "checkedAt": "2026-12-07T17:21:21.746233+00:00"
         }
       ]
     },
