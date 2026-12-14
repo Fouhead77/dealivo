@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:08:16.605580+00:00",
+  "updatedAt": "2026-12-14T23:02:08.079183+00:00",
   "policy": "Only source-documented offers are eligible. Generic extraction never creates coupons or old prices.",
   "sources": [
     {
@@ -12,7 +12,8 @@
     {
       "store": "E.Leclerc",
       "source": "https://www.e.leclerc/",
-      "reachable": true,
+      "reachable": false,
+      "error": "HTTP Error 403: Forbidden",
       "offers": []
     },
     {
@@ -44,7 +45,8 @@
     {
       "store": "Auchan",
       "source": "https://www.auchan.fr/",
-      "reachable": true,
+      "reachable": false,
+      "error": "HTTP Error 403: Forbidden",
       "offers": []
     },
     {

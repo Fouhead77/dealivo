@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:08:20.352391+00:00",
+  "updatedAt": "2026-12-14T23:02:12.674799+00:00",
   "policy": "Product deals require an explicit current price plus a source-documented discount. No inferred old prices.",
   "sources": [
     {
@@ -12,7 +12,8 @@
     {
       "store": "E.Leclerc",
       "source": "https://www.e.leclerc/prospectus",
-      "reachable": true,
+      "reachable": false,
+      "error": "HTTP Error 403: Forbidden",
       "products": []
     },
     {
@@ -32,68 +33,7 @@
       "store": "ALDI",
       "source": "https://www.aldi.fr/",
       "reachable": true,
-      "products": [
-        {
-          "store": "ALDI",
-          "title": "edi 08/12 au lundi 14/12\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Di",
-          "price": 3.39,
-          "oldPrice": 3.99,
-          "discountPercent": 15,
-          "source": "https://www.aldi.fr/",
-          "verifiedBySource": true,
-          "checkedAt": "2026-12-13T20:08:22.099272+00:00"
-        },
-        {
-          "store": "ALDI",
-          "title": "i 14/12\"} {\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content",
-          "price": 3.39,
-          "oldPrice": 3.99,
-          "discountPercent": 15,
-          "source": "https://www.aldi.fr/",
-          "verifiedBySource": true,
-          "checkedAt": "2026-12-13T20:08:22.099314+00:00"
-        },
-        {
-          "store": "ALDI",
-          "title": "m.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S50/push/S50_media-gourmet-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez notre Bloc de foie gras de canard GO",
-          "price": 3.39,
-          "oldPrice": 3.99,
-          "discountPercent": 15,
-          "source": "https://www.aldi.fr/",
-          "verifiedBySource": true,
-          "checkedAt": "2026-12-13T20:08:22.099330+00:00"
-        },
-        {
-          "store": "ALDI",
-          "title": "duct-assets/fr/Digital/cms-content/homepage/2026/S50/push/S50_media-gourmet-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez notre Bloc de foie gras de canard GOURMET FINEST CUIS",
-          "price": 3.39,
-          "oldPrice": 3.99,
-          "discountPercent": 15,
-          "source": "https://www.aldi.fr/",
-          "verifiedBySource": true,
-          "checkedAt": "2026-12-13T20:08:22.099342+00:00"
-        },
-        {
-          "store": "ALDI",
-          "title": "imageL\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S50/push/S50_media-gourmet-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-asset",
-          "price": 3.39,
-          "oldPrice": 3.99,
-          "discountPercent": 15,
-          "source": "https://www.aldi.fr/",
-          "verifiedBySource": true,
-          "checkedAt": "2026-12-13T20:08:22.100482+00:00"
-        },
-        {
-          "store": "ALDI",
-          "title": "prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/S50/push/S50_media-gourmet-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-",
-          "price": 3.39,
-          "oldPrice": 3.99,
-          "discountPercent": 15,
-          "source": "https://www.aldi.fr/",
-          "verifiedBySource": true,
-          "checkedAt": "2026-12-13T20:08:22.100499+00:00"
-        }
-      ]
+      "products": []
     },
     {
       "store": "Magasins U",
@@ -105,7 +45,8 @@
     {
       "store": "Auchan",
       "source": "https://www.auchan.fr/reductions/ep-reductions",
-      "reachable": true,
+      "reachable": false,
+      "error": "HTTP Error 403: Forbidden",
       "products": []
     }
   ]
