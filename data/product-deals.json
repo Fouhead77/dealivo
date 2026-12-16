@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:02:12.674799+00:00",
+  "updatedAt": "2026-12-16T01:25:20.962569+00:00",
   "policy": "Product deals require an explicit current price plus a source-documented discount. No inferred old prices.",
   "sources": [
     {
@@ -12,8 +12,7 @@
     {
       "store": "E.Leclerc",
       "source": "https://www.e.leclerc/prospectus",
-      "reachable": false,
-      "error": "HTTP Error 403: Forbidden",
+      "reachable": true,
       "products": []
     },
     {
@@ -45,8 +44,7 @@
     {
       "store": "Auchan",
       "source": "https://www.auchan.fr/reductions/ep-reductions",
-      "reachable": false,
-      "error": "HTTP Error 403: Forbidden",
+      "reachable": true,
       "products": []
     }
   ]
