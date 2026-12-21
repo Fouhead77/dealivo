@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:58:21.594266+00:00",
+  "updatedAt": "2026-12-21T13:21:28.159887+00:00",
   "policy": "Product deals require an explicit current price plus a source-documented discount. No inferred old prices.",
   "sources": [
     {
@@ -32,7 +32,68 @@
       "store": "ALDI",
       "source": "https://www.aldi.fr/",
       "reachable": true,
-      "products": []
+      "products": [
+        {
+          "store": "ALDI",
+          "title": "text\":\"https://schema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/s",
+          "price": 2.79,
+          "oldPrice": 3.49,
+          "discountPercent": 20,
+          "source": "https://www.aldi.fr/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:30.225188+00:00"
+        },
+        {
+          "store": "ALDI",
+          "title": "hema.org\",\"@type\":\"ImageObject\",\"author\":\"\",\"contentLocation\":\"\",\"contentUrl\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/s52/push/S52_media",
+          "price": 2.79,
+          "oldPrice": 3.49,
+          "discountPercent": 20,
+          "source": "https://www.aldi.fr/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:30.225247+00:00"
+        },
+        {
+          "store": "ALDI",
+          "title": "sh/S52_media-Offre-festive-special-we-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez notre offre spéciale week-end avec le Saumon fumé GOURMET FINEST CUISINE® à 2,79€ au lieu d",
+          "price": 2.79,
+          "oldPrice": 3.49,
+          "discountPercent": 20,
+          "source": "https://www.aldi.fr/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:30.225278+00:00"
+        },
+        {
+          "store": "ALDI",
+          "title": "e-festive-special-we-m.png\",\"datePublished\":\"\",\"description\":\"Découvrez notre offre spéciale week-end avec le Saumon fumé GOURMET FINEST CUISINE® à 2,79€ au lieu de 3,49€ et tous n",
+          "price": 2.79,
+          "oldPrice": 3.49,
+          "discountPercent": 20,
+          "source": "https://www.aldi.fr/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:30.225300+00:00"
+        },
+        {
+          "store": "ALDI",
+          "title": "sets/fr/Digital/cms-content/homepage/2026/s52/push/S52_media-Offre-festive-special-we-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage",
+          "price": 2.79,
+          "oldPrice": 3.49,
+          "discountPercent": 20,
+          "source": "https://www.aldi.fr/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:30.228314+00:00"
+        },
+        {
+          "store": "ALDI",
+          "title": "ms-content/homepage/2026/s52/push/S52_media-Offre-festive-special-we-d.png\",\"imageM\":\"https://prd.an-pcm.com/dam/non-product-assets/fr/Digital/cms-content/homepage/2026/s52/push/S5",
+          "price": 2.79,
+          "oldPrice": 3.49,
+          "discountPercent": 20,
+          "source": "https://www.aldi.fr/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:30.228352+00:00"
+        }
+      ]
     },
     {
       "store": "Magasins U",

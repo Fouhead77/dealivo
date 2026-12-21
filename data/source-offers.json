@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:58:17.842210+00:00",
+  "updatedAt": "2026-12-21T13:21:23.473289+00:00",
   "policy": "Only source-documented offers are eligible. Generic extraction never creates coupons or old prices.",
   "sources": [
     {
@@ -13,7 +13,215 @@
       "store": "E.Leclerc",
       "source": "https://www.e.leclerc/",
       "reachable": true,
-      "offers": []
+      "offers": [
+        {
+          "store": "E.Leclerc",
+          "title": "tro-island\")||customElements.define(\"astro-island\",y)}})(); Livres recette Air Fryer Notre sélection de calendriers et agendas 2027 Voir plus Calendrier mural Johnny Hallyday 2027 ",
+          "price": 19.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773493+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "es recette Air Fryer Notre sélection de calendriers et agendas 2027 Voir plus Calendrier mural Johnny Hallyday 2027 (Broché) Collectif Meilleure vente Prix 19,99€, remise 5 % 19 € ",
+          "price": 18.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773521+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "rs et agendas 2027 Voir plus Calendrier mural Johnny Hallyday 2027 (Broché) Collectif Meilleure vente Prix 19,99€, remise 5 % 19 € , 99 5 % -5% si retrait en magasin soit 18,99€ Ve",
+          "price": 19.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773530+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "thod\":\"\",\"stock_provider\":\"\",\"stock_type\":\"standard\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Olympique de",
+          "price": 14.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773558+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Olympique de Marseille 2027 (Broché) Collectif Prix 14,99€, remise 5 % 14 € ",
+          "price": 14.24,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773566+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": ",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Olympique de Marseille 2027 (Broché) Collectif Prix 14,99€, remise 5 % 14 € , 99 5 % -5% si retrait en magasin soit 14,24€ Ve",
+          "price": 14.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773572+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "\"shipping_method\":\"\",\"stock_provider\":\"\",\"stock_type\":\"standard\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Coco Wyo - Mon pe",
+          "price": 14.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773609+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": ",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Coco Wyo - Mon petit planner cosy (Broché) Coco Wyo Prix 14,99€, remise 5 % 14 € ",
+          "price": 14.24,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773616+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "ercent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Coco Wyo - Mon petit planner cosy (Broché) Coco Wyo Prix 14,99€, remise 5 % 14 € , 99 5 % -5% si retrait en magasin soit 14,24€ Vend",
+          "price": 14.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773622+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": ",\"stock_provider\":\"\",\"stock_type\":\"standard\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Le Chat - Mini-agenda Le Chat 2027 (B",
+          "price": 12.0,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773650+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "t_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Le Chat - Mini-agenda Le Chat 2027 (BD) Philippe Geluck Meilleure vente Prix 12,00€, remise 5 % 12 € ",
+          "price": 11.4,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773656+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": ",\"shipping_method\":\"\",\"stock_provider\":\"\",\"stock_type\":\"standard\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural",
+          "price": 19.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773683+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Formule 1 2027 (Broché) Collectif Prix 19,99€, remise 5 % 19 € ",
+          "price": 18.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773690+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "c_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Formule 1 2027 (Broché) Collectif Prix 19,99€, remise 5 % 19 € , 99 5 % -5% si retrait en magasin soit 18,99€ Ve",
+          "price": 19.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773696+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "ock_provider\":\"\",\"stock_type\":\"standard\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Motos d'exception - Agenda : Calendrier -",
+          "price": 14.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773721+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "clerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Motos d'exception - Agenda : Calendrier - Semainier 2027 (Broché) Collectif Prix 14,99€, remise 5 % 14 € ",
+          "price": 14.24,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773728+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "eclerc\",\"vendor_name\":\"\"} Motos d'exception - Agenda : Calendrier - Semainier 2027 (Broché) Collectif Prix 14,99€, remise 5 % 14 € , 99 5 % -5% si retrait en magasin soit 14,24€ Ve",
+          "price": 14.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773734+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "ipping_method\":\"\",\"stock_provider\":\"\",\"stock_type\":\"standard\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Sta",
+          "price": 14.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773760+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "upport\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Stars du Foot 2027 (Broché) Collectif Prix 14,99€, remise 5 % 14 € ",
+          "price": 14.24,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773768+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "rcent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Stars du Foot 2027 (Broché) Collectif Prix 14,99€, remise 5 % 14 € , 99 5 % -5% si retrait en magasin soit 14,24€ Ve",
+          "price": 14.99,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773773+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "re\",\"shipping_method\":\"\",\"stock_provider\":\"\",\"stock_type\":\"standard\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mu",
+          "price": 9.95,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773806+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "ndard\",\"support\":\"\",\"ticket_leclerc\":\"\",\"ticket_leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Chiots 2027 (Broché) Collectif Prix 9,95€, remise 5 % 9 € ",
+          "price": 9.45,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773819+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "leclerc_percent\":\"\",\"vendor\":\"Leclerc\",\"vendor_name\":\"\"} Calendrier mural Chiots 2027 (Broché) Collectif Prix 9,95€, remise 5 % 9 € , 95 5 % -5% si retrait en magasin soit 9,45€ Ve",
+          "price": 9.95,
+          "discountPercent": 5,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-21T13:21:23.773831+00:00"
+        }
+      ]
     },
     {
       "store": "Intermarché",
