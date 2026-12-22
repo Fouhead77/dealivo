@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:21:23.473289+00:00",
+  "updatedAt": "2026-12-22T12:52:14.462436+00:00",
   "policy": "Only source-documented offers are eligible. Generic extraction never creates coupons or old prices.",
   "sources": [
     {
@@ -21,7 +21,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773493+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750599+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -30,7 +30,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773521+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750627+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -39,7 +39,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773530+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750636+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -48,7 +48,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773558+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750662+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -57,7 +57,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773566+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750670+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -66,7 +66,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773572+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750676+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -75,7 +75,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773609+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750699+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -84,7 +84,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773616+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750706+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -93,7 +93,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773622+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750712+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -102,7 +102,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773650+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750738+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -111,7 +111,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773656+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750745+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -120,7 +120,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773683+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750770+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -129,7 +129,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773690+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750777+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -138,7 +138,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773696+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750782+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -147,7 +147,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773721+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750806+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -156,7 +156,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773728+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750813+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -165,7 +165,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773734+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750818+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -174,7 +174,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773760+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750842+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -183,7 +183,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773768+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750849+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -192,7 +192,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773773+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750855+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -201,7 +201,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773806+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750880+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -210,7 +210,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773819+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750886+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -219,7 +219,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-21T13:21:23.773831+00:00"
+          "checkedAt": "2026-12-22T12:52:14.750895+00:00"
         }
       ]
     },
