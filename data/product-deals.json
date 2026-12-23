@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:52:17.027765+00:00",
+  "updatedAt": "2026-12-23T12:31:47.603719+00:00",
   "policy": "Product deals require an explicit current price plus a source-documented discount. No inferred old prices.",
   "sources": [
     {
@@ -12,7 +12,8 @@
     {
       "store": "E.Leclerc",
       "source": "https://www.e.leclerc/prospectus",
-      "reachable": true,
+      "reachable": false,
+      "error": "HTTP Error 403: Forbidden",
       "products": []
     },
     {
@@ -41,7 +42,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-22T12:52:18.247176+00:00"
+          "checkedAt": "2026-12-23T12:31:49.567888+00:00"
         },
         {
           "store": "ALDI",
@@ -51,7 +52,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-22T12:52:18.247238+00:00"
+          "checkedAt": "2026-12-23T12:31:49.567925+00:00"
         },
         {
           "store": "ALDI",
@@ -61,7 +62,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-22T12:52:18.247270+00:00"
+          "checkedAt": "2026-12-23T12:31:49.567943+00:00"
         },
         {
           "store": "ALDI",
@@ -71,7 +72,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-22T12:52:18.247294+00:00"
+          "checkedAt": "2026-12-23T12:31:49.567956+00:00"
         },
         {
           "store": "ALDI",
@@ -81,7 +82,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-22T12:52:18.250307+00:00"
+          "checkedAt": "2026-12-23T12:31:49.569593+00:00"
         },
         {
           "store": "ALDI",
@@ -91,7 +92,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-22T12:52:18.250345+00:00"
+          "checkedAt": "2026-12-23T12:31:49.569615+00:00"
         }
       ]
     },
@@ -105,7 +106,8 @@
     {
       "store": "Auchan",
       "source": "https://www.auchan.fr/reductions/ep-reductions",
-      "reachable": true,
+      "reachable": false,
+      "error": "HTTP Error 403: Forbidden",
       "products": []
     }
   ]
