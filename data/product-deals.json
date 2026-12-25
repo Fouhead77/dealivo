@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:40:27.453970+00:00",
+  "updatedAt": "2026-12-25T12:27:16.318329+00:00",
   "policy": "Product deals require an explicit current price plus a source-documented discount. No inferred old prices.",
   "sources": [
     {
@@ -41,7 +41,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-24T12:40:28.933294+00:00"
+          "checkedAt": "2026-12-25T12:27:17.834240+00:00"
         },
         {
           "store": "ALDI",
@@ -51,7 +51,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-24T12:40:28.933355+00:00"
+          "checkedAt": "2026-12-25T12:27:17.834293+00:00"
         },
         {
           "store": "ALDI",
@@ -61,7 +61,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-24T12:40:28.933386+00:00"
+          "checkedAt": "2026-12-25T12:27:17.834324+00:00"
         },
         {
           "store": "ALDI",
@@ -71,7 +71,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-24T12:40:28.933408+00:00"
+          "checkedAt": "2026-12-25T12:27:17.834346+00:00"
         },
         {
           "store": "ALDI",
@@ -81,7 +81,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-24T12:40:28.936328+00:00"
+          "checkedAt": "2026-12-25T12:27:17.837246+00:00"
         },
         {
           "store": "ALDI",
@@ -91,7 +91,7 @@
           "discountPercent": 20,
           "source": "https://www.aldi.fr/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-24T12:40:28.936367+00:00"
+          "checkedAt": "2026-12-25T12:27:17.837287+00:00"
         }
       ]
     },
