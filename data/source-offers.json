@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:27:13.608012+00:00",
+  "updatedAt": "2026-12-26T11:49:15.579561+00:00",
   "policy": "Only source-documented offers are eligible. Generic extraction never creates coupons or old prices.",
   "sources": [
     {
@@ -16,12 +16,48 @@
       "offers": [
         {
           "store": "E.Leclerc",
+          "title": "s.get(\"astro-island\")||customElements.define(\"astro-island\",y)}})(); Promotion OP Blanc Maison : Matelas Emma à -50% Sélection chauffages Voir plus Radiateur électrique à mica avec",
+          "price": 200.0,
+          "discountPercent": 50,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-26T11:49:15.989111+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "|customElements.define(\"astro-island\",y)}})(); Promotion OP Blanc Maison : Matelas Emma à -50% Sélection chauffages Voir plus Radiateur électrique à mica avec thermostat Purline BO",
+          "price": 76.95,
+          "discountPercent": 50,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-26T11:49:15.989135+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "ne(\"astro-island\",y)}})(); Promotion OP Blanc Maison : Matelas Emma à -50% Sélection chauffages Voir plus Radiateur électrique à mica avec thermostat Purline BON PLAN Prix barré 20",
+          "price": 200.0,
+          "discountPercent": 50,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-26T11:49:15.989140+00:00"
+        },
+        {
+          "store": "E.Leclerc",
+          "title": "romotion OP Blanc Maison : Matelas Emma à -50% Sélection chauffages Voir plus Radiateur électrique à mica avec thermostat Purline BON PLAN Prix barré 200,00€, nouveau prix 76,95€, ",
+          "price": 0.83,
+          "discountPercent": 50,
+          "source": "https://www.e.leclerc/",
+          "verifiedBySource": true,
+          "checkedAt": "2026-12-26T11:49:15.989144+00:00"
+        },
+        {
+          "store": "E.Leclerc",
           "title": "tro-island\")||customElements.define(\"astro-island\",y)}})(); Livres recette Air Fryer Notre sélection de calendriers et agendas 2027 Voir plus Calendrier mural Johnny Hallyday 2027 ",
           "price": 19.99,
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071428+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989343+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -30,7 +66,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071458+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989347+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -39,7 +75,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071468+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989351+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -48,7 +84,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071496+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989368+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -57,7 +93,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071503+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989372+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -66,7 +102,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071528+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989388+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -75,7 +111,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071536+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989392+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -84,7 +120,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071542+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989395+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -93,7 +129,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071569+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989412+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -102,7 +138,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071576+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989416+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -111,7 +147,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071602+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989432+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -120,7 +156,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071609+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989436+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -129,7 +165,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071615+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989440+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -138,7 +174,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071640+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989455+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -147,7 +183,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071647+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989459+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -156,7 +192,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071653+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989463+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -165,7 +201,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071678+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989478+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -174,7 +210,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071684+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989482+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -183,7 +219,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071691+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989486+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -192,7 +228,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071721+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989501+00:00"
         },
         {
           "store": "E.Leclerc",
@@ -201,7 +237,7 @@
           "discountPercent": 5,
           "source": "https://www.e.leclerc/",
           "verifiedBySource": true,
-          "checkedAt": "2026-12-25T12:27:14.071734+00:00"
+          "checkedAt": "2026-12-26T11:49:15.989505+00:00"
         }
       ]
     },
